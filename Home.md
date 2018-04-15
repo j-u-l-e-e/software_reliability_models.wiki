@@ -3,6 +3,7 @@ This is a student created project for calculation software reliability estimates
 
 ## Lipova modelis
 ![](http://latex.codecogs.com/gif.latex?Q(n,m)%20=%20(%20\frac{k}{n+m}%20)%20*%20q^{n+m}%20*%20(1-q)^{k-n-m}%20*%20\frac{%20\frac{N}{n}%20\times%20\frac{M}{m}%20}{\frac{N+M}{n+m}})
+
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Lipova-modelis
 
 ## Modelis programmas pabeigšanas laika noteikšanai
