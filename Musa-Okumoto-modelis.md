@@ -1,0 +1,1 @@
+Musa-Okumoto modelis ir arī saukts par logoritmiskā Puasona izpildes laika modeli. Modeļa darbības pamatā tiek pieņemts, ka kļūdas notiek ar vienādu iespējamību un ir viena no otras neatkarīgas.
