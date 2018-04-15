@@ -1,0 +1,1 @@
+Veibula modelis ir dinamiskais nepārtrauktais programmatūras drošuma novērtēšanas modelis. Dati, kurus prasa Veibula modelis, ir atteiču laika momenti ti.
