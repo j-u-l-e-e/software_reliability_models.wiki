@@ -1,0 +1,2 @@
+Programmas pabeigšanas laika noteikšanai modelis izmanto priekš programmatūrai kurai piemīt modulitāte. Tas nozīme kā sistēmu ir iespējams sadalīt pēc moduļiem, kuri var būt saistīti starp sēvi vai būt neatkarīgi. Izmaiņas vienā sistēmas moduli var izraisīt izmaiņas arī citos moduļos. Izmantojot formulu zēmāk ir iespējams noteikt cik daudz izmaniņas izraisīs izmaiņas viena moduli un cik daudz laika būs noterēts priekš katra moduļa labošanai.
+
