@@ -22,5 +22,5 @@ Link to the description: https://github.com/j-u-l-e-e/software_reliability_model
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Veibula-modelis
 
 ## Šneidevinda modelis
-
+![](https://image.ibb.co/dXxSSS/Capture.jpg)
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/%C5%A0neidevinda-modelis
