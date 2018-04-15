@@ -7,6 +7,7 @@ Link to the description: https://github.com/j-u-l-e-e/software_reliability_model
 
 ## Modelis programmas pabeigšanas laika noteikšanai
 ![](https://image.ibb.co/kfVxSS/time_model.png)
+
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Modelis-programmas-pabeig%C5%A1anas-laika-noteik%C5%A1anai
 
 ## Musa Okumoto modelis
