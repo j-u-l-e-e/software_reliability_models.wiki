@@ -6,11 +6,11 @@ This is a student created project for calculation software reliability estimates
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Lipova-modelis
 
 ## Modelis programmas pabeigšanas laika noteikšanai
-![](file:///C:/Users/Konstantins/Documents/software_reliability_models/Maksims/about/time%20model.png)
+![](https://image.ibb.co/kfVxSS/time_model.png)
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Modelis-programmas-pabeig%C5%A1anas-laika-noteik%C5%A1anai
 
 ## Musa Okumoto modelis
-![](file:///C:/Users/Konstantins/Documents/software_reliability_models/Maksims/about/musa-okumoto%20formula.png)
+![](https://image.ibb.co/ctpJZ7/musa_okumoto_formula.png)
 Link to the description: https://github.com/j-u-l-e-e/software_reliability_models/wiki/Musa-Okumoto-modelis
 
 ## Teksta modelis
