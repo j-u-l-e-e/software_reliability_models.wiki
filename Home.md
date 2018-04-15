@@ -1,7 +1,7 @@
 Welcome to the software_reliability_models wiki!
 This is a student created project for calculation software reliability estimates with these models:
 
-**Lipova modelis**
+# **Lipova modelis**
 https://github.com/j-u-l-e-e/software_reliability_models/wiki/Lipova-modelis
 
 **Modelis programmas pabeigšanas laika noteikšanai**
