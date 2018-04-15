@@ -1,0 +1,3 @@
+Šneidervinda modelis ir diskrētais dinamiskais drošuma modelis. Tas pamatā ir ideja, ka jaunākie dati par atteicēm dod precīzāko prognozi par sistēmas uzvedību nākotnē, salīdzinot ar agrākiem datiem. Atteiču intensitāte var mainīties testēšanas gaitā un jaunākie dati labāk raksturo pašreizējo programmatūras drošuma līmeni. Modelis izmanto atteiču skaitu laikā vienībā vienāda garuma laika intervālos. Pieņemsim, ka tiek aplukoti n laika periodi. Šneidervinda modelī dati par katru no laika intervāliem ir vienādi svarīgi un drošuma novērtēšanā tiek ņemts vērā atteiču skaits katrā laika intervālā
+
+Dati, kurus prasa Šneidevinda modelis, ir kļūdu skaits fi vienāda garuma n laika intervālos.
